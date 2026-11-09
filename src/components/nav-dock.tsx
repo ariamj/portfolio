@@ -4,7 +4,7 @@ import { RiBrushLine, RiCloseLargeLine, RiGithubLine, RiLinkedinLine, RiMenuLine
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import React from 'react'
-import { House } from 'lucide-react'
+import { CodeIcon, House } from 'lucide-react'
 import { Link } from 'wouter'
 
 export function NavDock() {
@@ -26,6 +26,12 @@ export function NavDock() {
             label: "Artfolio",
             href: "/artfolio",
             external: false
+        },
+        {
+            icon: <CodeIcon className="size-4 text-white" />,
+            label: "Developer Portfolio",
+            href: "https://ariannaj.vercel.app/",
+            external: true
         },
         {
             icon: <RiGithubLine className="size-4 text-white" />,
