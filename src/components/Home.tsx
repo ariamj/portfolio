@@ -3,6 +3,8 @@ import { ProjectCard } from '@/components/project-card'
 import { Brush, PlayIcon, Trophy } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { InteractiveGridPattern } from '@/components/ui/interactive-grid-pattern'
+import { Marquee } from '@/components/ui/marquee'
+import { BentoCard, BentoGrid } from '@/components/ui/bento-grid'
 
 import fish_animation from '@/assets/images/Fish_Animation.gif'
 import jellyfish_animation from '@/assets/images/Jellyfish_Animation.gif'
@@ -11,14 +13,30 @@ import portfolio_thumbnail from '@/assets/images/portfolio_thumbnail.png'
 import cat_animation_thumbnail from '@/assets/images/cat_animation_thumbnail.png'
 import ceramics_timeline_thumbnail from '@/assets/images/ceramics_timeline_thumbnail.png'
 import big_2_thumbnail from '@/assets/images/big_2_thumbnail.png'
-import { Marquee } from '@/components/ui/marquee'
-import { BentoCard, BentoGrid } from '@/components/ui/bento-grid'
+import village_generator_thumbnail from '@/assets/images/CustomVillageUIDemo_Thumbnail.png'
+import primitive_polygon_generator_thumbnail from '@/assets/images/SceneGeneratorDemo_Thumbnail.png'
 
 function Home() {
 
 //   const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
 
   const projects = [
+    {
+      title: "Procedural Village Generator",
+      description: "A procedural village generator built with Python Maya. The generator creates a village layout with roads, buildings, and forestry based on user-defined parameters. I implemented the procedural generation algorithm, including the placement of roads, buildings, and forestry, as well as the integration of user-defined parameters to customize the generated village layout.",
+      mediaSrc: "https://youtube.com/embed/CHi3RqZ4kc4",
+      thumbnailSrc: village_generator_thumbnail,
+      thumbnailAlt: "Procedural Village Generator Short Demo",
+      image: false,
+    },
+    {
+      title: "Primitive Polygon Generator",
+      description: "A procedural primitive polygon generator built with Python Maya. The generator creates a variety of primitive polygon shapes based on user-defined parameters and selection. I implemented the procedural generation algorithm, including the creation of various primitive polygon shapes, as well as the integration of user-defined parameters to customize the generated shapes.",
+      mediaSrc: "https://youtube.com/embed/OW0dEE_XU70",
+      thumbnailSrc: primitive_polygon_generator_thumbnail,
+      thumbnailAlt: "Primitive Polygon Generator Short Demo",
+      image: false,
+    },
     {
       title: "Harmonic Hustle",
       description: "A team-developed rhythm-based game built with C++ and OpenGL using the Entity-Component-System (ECS) pattern. The game features multiple interactive scenes, key mapping, audio integration, and theme-consistent user interfaces. My contributions focused primarily on implementing dynamic text rendering with the FreeType library, developing game logic, and helping plan and map out UI scenes. I also contributed to JSON-based game state persistence and other gameplay functionality.",
