@@ -15,7 +15,7 @@ import ceramics_timeline_thumbnail from '@/assets/images/ceramics_timeline_thumb
 import big_2_thumbnail from '@/assets/images/big_2_thumbnail.png'
 import village_generator_thumbnail from '@/assets/images/CustomVillageUIDemo_Thumbnail.png'
 import primitive_polygon_generator_thumbnail from '@/assets/images/SceneGeneratorDemo_Thumbnail.png'
-import procedural_temple_thumbnail from '@/assets/images/ProceduralTemple_Thumbnail.png'
+import procedural_temple_thumbnail from '@/assets/images/proceduralTemple_Thumbnail.png'
 
 function Home() {
 
