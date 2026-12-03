@@ -15,12 +15,21 @@ import ceramics_timeline_thumbnail from '@/assets/images/ceramics_timeline_thumb
 import big_2_thumbnail from '@/assets/images/big_2_thumbnail.png'
 import village_generator_thumbnail from '@/assets/images/CustomVillageUIDemo_Thumbnail.png'
 import primitive_polygon_generator_thumbnail from '@/assets/images/SceneGeneratorDemo_Thumbnail.png'
+import procedural_temple_thumbnail from '@/assets/images/proceduralTemple_Thumbnail.png'
 
 function Home() {
 
 //   const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
 
   const projects = [
+    {
+      title: "Roman Temple Creator",
+      description: "A procedural modeling tool developed in Houdini that allows artists to generate and customize a Roman temple through an intuitive set of adjustable parameters. Built primarily with Houdini's node-based workflows, the tool uses parameter-driven geometry to dynamically update architectural elements while maintaining structural consistency. A small amount of VEX is used for custom parameter handling and procedural placement.",
+      mediaSrc: "https://youtube.com/embed/Up6xaTyMbc8",
+      thumbnailSrc: procedural_temple_thumbnail,
+      thumbnailAlt: "Procedural Roman Temple Generator Short Demo",
+      image: false,
+    },
     {
       title: "Procedural Village Generator",
       description: "A procedural village generator built with Python Maya. The generator creates a village layout with roads, buildings, and forestry based on user-defined parameters. I implemented the procedural generation algorithm, including the placement of roads, buildings, and forestry, as well as the integration of user-defined parameters to customize the generated village layout.",
